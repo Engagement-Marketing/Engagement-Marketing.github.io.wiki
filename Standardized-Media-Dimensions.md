@@ -4,7 +4,9 @@ Several standard dimensions are included including ad sizes and screen resolutio
 units in pixels
 
 - <https://www.iab.com/guidelines/iab-display-advertising-guidelines/>
-- <http://www.iab.com/wp-content/uploads/2015/11/IAB_Display_Mobile_Creative_Guidelines_HTML5_2015.pdf>
+  - <http://www.iab.com/wp-content/uploads/2015/11/IAB_Display_Mobile_Creative_Guidelines_HTML5_2015.pdf>
+- <https://en.wikipedia.org/wiki/Computer_display_standard>
+  - <https://en.wikipedia.org/wiki/File:Vector_Video_Standards2.svg>
 
 #### Ad Sizes Standards  
 Keyword: Dimension  
